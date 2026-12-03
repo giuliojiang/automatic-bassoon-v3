@@ -894,7 +894,9 @@
     "RS1-baba-yetu-14.png.enc",
     "RS1-baba-yetu-15.png.enc"
    ],
-   "audios": []
+   "audios": [
+    "tenor.mp3"
+   ]
   },
   {
    "name": "RS1-bad-things",
@@ -1029,7 +1031,9 @@
     "RS1-golden-4.png.enc",
     "RS1-golden-5.png.enc"
    ],
-   "audios": []
+   "audios": [
+    "tenor.mp3"
+   ]
   },
   {
    "name": "RS1-goodbye-moonmen",
@@ -1085,7 +1089,9 @@
     "RS1-guren-no-yumiya-5.png.enc",
     "RS1-guren-no-yumiya-6.png.enc"
    ],
-   "audios": []
+   "audios": [
+    "tenor.mp3"
+   ]
   },
   {
    "name": "RS1-guren-no-yumiya-original",
@@ -1231,7 +1237,9 @@
     "RS1-kamado-tanjiro-no-uta-7.png.enc",
     "RS1-kamado-tanjiro-no-uta-8.png.enc"
    ],
-   "audios": []
+   "audios": [
+    "tenor.mp3"
+   ]
   },
   {
    "name": "RS1-kaze-no-toorimichi",
@@ -1251,7 +1259,9 @@
    "pages": [
     "RS1-leave-her-johnny-1.png.enc"
    ],
-   "audios": []
+   "audios": [
+    "tenor.mp3"
+   ]
   },
   {
    "name": "RS1-liberi-fatali",
@@ -1262,7 +1272,10 @@
     "RS1-liberi-fatali-3.png.enc",
     "RS1-liberi-fatali-4.png.enc"
    ],
-   "audios": []
+   "audios": [
+    "tenor1.mp3",
+    "tenor.mp3"
+   ]
   },
   {
    "name": "RS1-live-gloriously",
@@ -1289,7 +1302,10 @@
     "RS1-live-gloriously-19.png.enc",
     "RS1-live-gloriously-20.png.enc"
    ],
-   "audios": []
+   "audios": [
+    "tenor1.mp3",
+    "tenor2.mp3"
+   ]
   },
   {
    "name": "RS1-lord-of-the-rings-medley",
@@ -1329,7 +1345,9 @@
     "RS1-lumiere-clair-obscur-3.png.enc",
     "RS1-lumiere-clair-obscur-4.png.enc"
    ],
-   "audios": []
+   "audios": [
+    "tenor.mp3"
+   ]
   },
   {
    "name": "RS1-may-it-be",
@@ -1481,7 +1499,9 @@
     "RS1-sailor-moon-theme-5.png.enc",
     "RS1-sailor-moon-theme-6.png.enc"
    ],
-   "audios": []
+   "audios": [
+    "tenor.mp3"
+   ]
   },
   {
    "name": "RS1-setting-sail-coming-home",
@@ -1563,7 +1583,10 @@
     "RS1-sogno-di-volare-22.png.enc",
     "RS1-sogno-di-volare-23.png.enc"
    ],
-   "audios": []
+   "audios": [
+    "tenor1.mp3",
+    "tenor2.mp3"
+   ]
   },
   {
    "name": "RS1-somewhere-in-my-memory",
