@@ -951,7 +951,9 @@
     "RS1-blood-upon-the-snow-3.png.enc",
     "RS1-blood-upon-the-snow-4.png.enc"
    ],
-   "audios": []
+   "audios": [
+    "tenor.mp3"
+   ]
   },
   {
    "name": "RS1-burn-butcher-burn",
@@ -1189,7 +1191,9 @@
     "RS1-in-the-blood-12.png.enc",
     "RS1-in-the-blood-13.png.enc"
    ],
-   "audios": []
+   "audios": [
+    "tenor.mp3"
+   ]
   },
   {
    "name": "RS1-jenny-of-oldstones",
@@ -1202,7 +1206,9 @@
     "RS1-jenny-of-oldstones-5.png.enc",
     "RS1-jenny-of-oldstones-6.png.enc"
    ],
-   "audios": []
+   "audios": [
+    "tenor.mp3"
+   ]
   },
   {
    "name": "RS1-jump-up-superstar",
@@ -1334,7 +1340,9 @@
     "RS1-lullaby-of-woe-3.png.enc",
     "RS1-lullaby-of-woe-4.png.enc"
    ],
-   "audios": []
+   "audios": [
+    "tenor.mp3"
+   ]
   },
   {
    "name": "RS1-lumiere-clair-obscur",
@@ -1386,7 +1394,10 @@
     "RS1-moonlight-guide-us-2.png.enc",
     "RS1-moonlight-guide-us-3.png.enc"
    ],
-   "audios": []
+   "audios": [
+    "tenor1.mp3",
+    "tenor2.mp3"
+   ]
   },
   {
    "name": "RS1-muppet-christmas-carol-medley",
@@ -1474,7 +1485,10 @@
     "RS1-rain-2.png.enc",
     "RS1-rain-3.png.enc"
    ],
-   "audios": []
+   "audios": [
+    "tenor1.mp3",
+    "tenor2.mp3"
+   ]
   },
   {
    "name": "RS1-rivers-in-the-desert",
@@ -1544,7 +1558,9 @@
     "RS1-snakes-4.png.enc",
     "RS1-snakes-5.png.enc"
    ],
-   "audios": []
+   "audios": [
+    "tenor.mp3"
+   ]
   },
   {
    "name": "RS1-so-long-and-thanks-for-all-the-fish",
@@ -1673,7 +1689,9 @@
     "RS1-the-dawn-will-come-3.png.enc",
     "RS1-the-dawn-will-come-4.png.enc"
    ],
-   "audios": []
+   "audios": [
+    "tenor.mp3"
+   ]
   },
   {
    "name": "RS1-the-delicious-last-course",
@@ -1709,7 +1727,10 @@
     "RS1-the-light-we-cast-6.png.enc",
     "RS1-the-light-we-cast-7.png.enc"
    ],
-   "audios": []
+   "audios": [
+    "tenor1.mp3",
+    "tenor2.mp3"
+   ]
   },
   {
    "name": "RS1-the-lion-king-medley",
@@ -1748,7 +1769,9 @@
     "RS1-the-poet-and-the-muse-4.png.enc",
     "RS1-the-poet-and-the-muse-5.png.enc"
    ],
-   "audios": []
+   "audios": [
+    "tenor.mp3"
+   ]
   },
   {
    "name": "RS1-the-world-is-gonna-end-tonight",
@@ -1794,7 +1817,10 @@
     "RS1-vogel-im-kafig-12.png.enc",
     "RS1-vogel-im-kafig-13.png.enc"
    ],
-   "audios": []
+   "audios": [
+    "tenor1.mp3",
+    "tenor2.mp3"
+   ]
   },
   {
    "name": "RS1-walk-through-the-fire",
@@ -1821,7 +1847,9 @@
     "RS1-warbringers-jaina-2.png.enc",
     "RS1-warbringers-jaina-3.png.enc"
    ],
-   "audios": []
+   "audios": [
+    "tenor.mp3"
+   ]
   },
   {
    "name": "RS1-warriors",
